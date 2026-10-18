@@ -1,0 +1,13 @@
+# Local environment files
+.env
+.env.*
+
+# Compiled Go outputs
+*.exe
+*.test
+*.out
+*.prof
+/filesrv/main
+/read_print/main
+/fileIO/file2.txt
+/read_print/test.txt
